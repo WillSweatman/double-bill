@@ -1,0 +1,72 @@
+{% extends "catalogue/base.html" %}
+
+{% block title %}{{ film.title }} · Double Bill{% endblock %}
+
+
+{% block content %}
+<a class="back" href="javascript:history.length > 1 ? history.back() : location.assign('{% url 'search' %}')">&larr; Back to results</a>
+
+<div class="film">
+  {% if film.poster_path %}
+    <img class="film-poster" alt="" src="https://image.tmdb.org/t/p/w342{{ film.poster_path }}">
+  {% else %}
+    <div class="film-poster"></div>
+  {% endif %}
+  <div>
+    <h1>{{ film.title }}{% if film.release_date %} <span class="muted">({{ film.release_date.year }})</span>{% endif %}</h1>
+    {% if film.tagline %}<p class="tagline">{{ film.tagline }}</p>{% endif %}
+    <p>{% for g in genres %}<span class="tag">{{ g.name }}</span>{% endfor %}</p>
+    {% if film.overview %}<p>{{ film.overview }}</p>{% endif %}
+
+    <dl>
+      {% if film.vote_count %}<dt>Rating</dt><dd><span class="win">★ {{ film.vote_average|floatformat:1 }}</span> <span class="muted">from {{ film.vote_count }} votes</span></dd>{% endif %}
+      {% if film.runtime %}<dt>Runtime</dt><dd>{{ film.runtime }} minutes</dd>{% endif %}
+      {% if film.release_date %}<dt>Released</dt><dd>{{ film.release_date }}</dd>{% endif %}
+      {% if film.uk_release_date %}<dt>UK release</dt><dd>{{ film.uk_release_date }}{% if film.uk_certification %} · rated {{ film.uk_certification }}{% endif %}</dd>{% elif film.uk_certification %}<dt>UK rating</dt><dd>{{ film.uk_certification }}</dd>{% endif %}
+      {% if film.original_title and film.original_title != film.title %}<dt>Original title</dt><dd>{{ film.original_title }}</dd>{% endif %}
+      {% if film.original_language %}<dt>Language</dt><dd>{{ film.original_language }}</dd>{% endif %}
+      {% for job, names in crew %}<dt>{{ job }}</dt><dd>{{ names|join:", " }}</dd>{% endfor %}
+    </dl>
+
+    {% if nominations %}
+      <h2>Oscars</h2>
+      <ul>
+        {% for n in nominations %}
+          <li>{% if n.won %}<span class="win">Won</span>{% else %}Nominated{% endif %}:
+              {{ n.get_category_display }}{% if n.nominee %} · {{ n.nominee }}{% endif %}{% if n.ceremony_year %} <span class="muted">({{ n.ceremony_year }})</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</div>
+
+{% if cast %}
+  <h2>Cast</h2>
+  <ul class="cast">
+    {% for c in cast %}<li>{{ c.person.name }}{% if c.character %} <span class="muted">as {{ c.character }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+{% endif %}
+
+{% if keywords %}
+  <h2>Keywords</h2>
+  <p>{% for k in keywords %}<span class="tag">{{ k.name }}</span>{% endfor %}</p>
+{% endif %}
+
+{% if same_collection %}
+  <h2>{{ film.collection.name }}</h2>
+  <ul>
+    {% for other in same_collection %}
+      <li><a href="{% url 'film' other.tmdb_id %}">{{ other.title }}</a>{% if other.release_date %} <span class="muted">({{ other.release_date.year }})</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+{% endif %}
+
+{% if alternative_titles %}
+  <details>
+    <summary>Alternative titles ({{ alternative_titles|length }})</summary>
+    <ul>
+      {% for t in alternative_titles %}<li>{{ t.title }} <span class="muted">{{ t.country }}</span></li>{% endfor %}
+    </ul>
+  </details>
+{% endif %}
+{% endblock %}

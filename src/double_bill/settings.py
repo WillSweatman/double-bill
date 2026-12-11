@@ -27,7 +27,25 @@ DEBUG = os.environ.get("DEBUG", "True") == "True"
 ALLOWED_HOSTS: list[str] = []
 
 INSTALLED_APPS = [
+    "django.contrib.staticfiles",
     "double_bill.catalogue",
+]
+
+# The stylesheet is built from the SCSS in the catalogue app with `npm run css`.
+STATIC_URL = "static/"
+
+MIDDLEWARE = ["django.middleware.common.CommonMiddleware"]
+
+ROOT_URLCONF = "double_bill.urls"
+
+TEMPLATES = [
+    {
+        "BACKEND": "django.template.backends.django.DjangoTemplates",
+        "APP_DIRS": True,
+        "OPTIONS": {
+            "context_processors": ["django.template.context_processors.request"]
+        },
+    }
 ]
 
 DATABASES = {"default": database_from_url(os.environ["DATABASE_URL"])}

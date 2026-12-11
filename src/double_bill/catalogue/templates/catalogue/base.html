@@ -1,0 +1,17 @@
+{% load static %}<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Double Bill{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'catalogue/css/styles.css' %}">
+</head>
+<body>
+  <header><a href="{% url 'search' %}">Double <span>Bill</span></a></header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+    Posters and film data are from TMDB.
+  </footer>
+</body>
+</html>

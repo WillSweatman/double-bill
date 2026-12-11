@@ -1,0 +1,112 @@
+{% extends "catalogue/base.html" %}
+
+{% block content %}
+<div class="layout">
+  <form id="filters" class="filters" method="get" action="{% url 'search' %}">
+    <h3>Search</h3>
+    <input type="search" name="q" value="{{ filters.q }}"
+           placeholder="Title, actor, director, keyword" autofocus>
+
+    <label class="switch">
+      <input type="checkbox" name="english" value="1"
+             {% if filters.english_only %}checked{% endif %}>
+      <span class="slider"></span>
+      <span class="switch-label">English language only</span>
+    </label>
+
+    <h3>Genre</h3>
+    <div class="pills">
+      {% for genre in genres %}
+        <label>
+          <input type="checkbox" name="genre" value="{{ genre.id }}"
+                 {% if genre.id in selected_genres %}checked{% endif %}>
+          <span>{{ genre.name }}</span>
+        </label>
+      {% endfor %}
+    </div>
+
+    {% if awards %}
+    <h3>Oscars</h3>
+    <div class="pills">
+      {% for value, label in awards %}
+        <label>
+          <input type="radio" name="award" value="{{ value }}"
+                 {% if value == filters.award %}checked{% endif %}>
+          <span>{{ label }}</span>
+        </label>
+      {% endfor %}
+    </div>
+    <label class="switch">
+      <input type="checkbox" name="won" value="1"
+             {% if filters.won_only %}checked{% endif %}>
+      <span class="slider"></span>
+      <span class="switch-label">Winners only</span>
+    </label>
+    {% endif %}
+
+    <h3>Year</h3>
+    <div class="range-labels"><span id="year-min-label">{{ year_min }}</span>
+      <span id="year-max-label">{{ year_max }}</span></div>
+    <input type="range" id="year-min" name="year_min" min="{{ year_low }}"
+           max="{{ year_high }}" value="{{ year_min }}" aria-label="Earliest year">
+    <input type="range" id="year-max" name="year_max" min="{{ year_low }}"
+           max="{{ year_high }}" value="{{ year_max }}" aria-label="Latest year">
+
+    <h3>Minimum rating</h3>
+    <div class="range-labels"><span id="rating-label">{{ filters.min_rating|floatformat:1 }}</span>
+      <span class="muted">out of 10</span></div>
+    <input type="range" id="rating" name="min_rating" min="0" max="9" step="0.5"
+           value="{{ filters.min_rating }}" aria-label="Minimum rating">
+
+    <h3>Sort by</h3>
+    <select name="sort">
+      {% for key, label in sorts %}
+        <option value="{{ key }}" {% if key == filters.sort %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+
+    <a class="clear" href="{% url 'search' %}">Clear all</a>
+  </form>
+
+  <section id="results">{% include "catalogue/_results.html" %}</section>
+</div>
+
+<script>
+  const form = document.getElementById('filters');
+  const results = document.getElementById('results');
+  const yearMin = document.getElementById('year-min');
+  const yearMax = document.getElementById('year-max');
+  let timer;
+
+  function labels() {
+    // Keep the two year handles from crossing.
+    if (+yearMin.value > +yearMax.value) {
+      (document.activeElement === yearMin ? yearMax : yearMin).value =
+        document.activeElement === yearMin ? yearMin.value : yearMax.value;
+    }
+    document.getElementById('year-min-label').textContent = yearMin.value;
+    document.getElementById('year-max-label').textContent = yearMax.value;
+    document.getElementById('rating-label').textContent =
+      (+document.getElementById('rating').value).toFixed(1);
+  }
+
+  async function search() {
+    const params = new URLSearchParams(new FormData(form));
+    results.classList.add('loading');
+    try {
+      const response = await fetch('?' + params + '&partial=1');
+      results.innerHTML = await response.text();
+      history.replaceState(null, '', '?' + params);
+    } finally {
+      results.classList.remove('loading');
+    }
+  }
+
+  form.addEventListener('input', () => {
+    labels();
+    clearTimeout(timer);
+    timer = setTimeout(search, 250);
+  });
+  form.addEventListener('submit', (event) => { event.preventDefault(); search(); });
+</script>
+{% endblock %}

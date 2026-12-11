@@ -1,0 +1,41 @@
+<p class="summary">{{ total|default:"No" }} film{{ total|pluralize }}{% if total %}, page {{ page.number }} of {{ page.paginator.num_pages }}{% endif %}</p>
+
+<div class="grid">
+  {% for film in films %}
+    <a class="card" href="{% url 'film' film.tmdb_id %}">
+      {% if film.poster_path %}
+        <img class="poster" loading="lazy" alt=""
+             src="https://image.tmdb.org/t/p/w185{{ film.poster_path }}">
+      {% else %}
+        <div class="poster"></div>
+      {% endif %}
+      <div>
+        <h2>{{ film.title }}{% if film.release_date %} <span class="muted">({{ film.release_date.year }})</span>{% endif %}</h2>
+        <p class="muted">
+          {% if film.directors %}Directed by {% for d in film.directors %}{{ d.person.name }}{% if not forloop.last %}, {% endif %}{% endfor %}{% endif %}
+        </p>
+        <p class="muted">{% for c in film.cast.all|slice:":4" %}{{ c.person.name }}{% if not forloop.last %}, {% endif %}{% endfor %}</p>
+        <p>
+          {% if film.vote_count %}<span class="score">★ {{ film.vote_average|floatformat:1 }}</span>{% endif %}
+          {% if film.runtime %}<span class="muted"> · {{ film.runtime }} min</span>{% endif %}
+          {% if film.uk_certification %}<span class="muted"> · {{ film.uk_certification }}</span>{% endif %}
+        </p>
+        {% if film.oscar_noms %}<p class="oscar-line">{{ film.oscar_noms }} Oscar nomination{{ film.oscar_noms|pluralize }}{% if film.oscar_wins %}, {{ film.oscar_wins }} won{% endif %}</p>{% endif %}
+        <p>{% for g in film.genres.all %}<span class="tag">{{ g.name }}</span>{% endfor %}</p>
+      </div>
+    </a>
+  {% empty %}
+    <p class="muted">No films match. Try fewer filters.</p>
+  {% endfor %}
+</div>
+
+{% if page.paginator.num_pages > 1 %}
+  <div class="pager">
+    {% if page.has_previous %}
+      <a href="?{% if query_string %}{{ query_string }}&{% endif %}page={{ page.previous_page_number }}">&larr; Previous</a>
+    {% else %}<span></span>{% endif %}
+    {% if page.has_next %}
+      <a href="?{% if query_string %}{{ query_string }}&{% endif %}page={{ page.next_page_number }}">Next &rarr;</a>
+    {% endif %}
+  </div>
+{% endif %}
