@@ -1,0 +1,28 @@
+﻿// Colours
+$bg: #14161a;
+$panel: #1d2026;
+$line: #2d323b;
+$text: #e8e9ec;
+$muted: #9aa0ab;
+$accent: #f2b53b;
+$accent-text: #1a1305;
+
+// Shape and layout
+$radius: 10px;
+$radius-small: 6px;
+$radius-pill: 999px;
+$page-width: 1180px;
+$sidebar-width: 280px;
+$breakpoint-narrow: 800px;
+
+@mixin narrow {
+  @media (max-width: $breakpoint-narrow) {
+    @content;
+  }
+}
+
+// A visible keyboard focus ring.
+@mixin focus-ring($offset: 0) {
+  outline: 2px solid $text;
+  outline-offset: $offset;
+}

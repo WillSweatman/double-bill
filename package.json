@@ -1,0 +1,12 @@
+{
+  "name": "double-bill",
+  "private": true,
+  "description": "Style build for the Double Bill film site.",
+  "scripts": {
+    "css": "sass --style=compressed --source-map src/double_bill/catalogue/static/catalogue/scss/styles.scss:src/double_bill/catalogue/static/catalogue/css/styles.css",
+    "css:watch": "sass --watch --style=expanded --source-map src/double_bill/catalogue/static/catalogue/scss/styles.scss:src/double_bill/catalogue/static/catalogue/css/styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

@@ -14,3 +14,6 @@ data/processed/*
 .ipynb_checkpoints/
 dist/
 
+# Front-end build
+node_modules/
+src/double_bill/catalogue/static/catalogue/css/

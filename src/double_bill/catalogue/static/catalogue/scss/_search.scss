@@ -1,0 +1,226 @@
+@use "variables" as v;
+
+.layout {
+  display: grid;
+  grid-template-columns: v.$sidebar-width 1fr;
+  gap: 28px;
+
+  @include v.narrow {
+    grid-template-columns: 1fr;
+  }
+}
+
+// The filter panel
+.filters {
+  align-self: start;
+  padding: 16px;
+  background: v.$panel;
+  border: 1px solid v.$line;
+  border-radius: v.$radius;
+
+  h3 {
+    margin: 18px 0 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: v.$muted;
+
+    &:first-of-type {
+      margin-top: 0;
+    }
+  }
+
+  input[type="search"],
+  select {
+    width: 100%;
+    padding: 9px 11px;
+    background: v.$bg;
+    color: v.$text;
+    border: 1px solid v.$line;
+    border-radius: 8px;
+    font: inherit;
+  }
+
+  input[type="range"] {
+    width: 100%;
+    accent-color: v.$accent;
+  }
+}
+
+.clear {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 13px;
+  color: v.$muted;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+// The on/off switch
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  cursor: pointer;
+  user-select: none;
+
+  input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+
+    &:checked + .slider {
+      background: v.$accent;
+
+      &::after {
+        transform: translateX(16px);
+        background: v.$accent-text;
+      }
+    }
+
+    &:focus-visible + .slider {
+      @include v.focus-ring(2px);
+    }
+  }
+
+  .slider {
+    position: relative;
+    flex: none;
+    width: 38px;
+    height: 22px;
+    background: v.$line;
+    border-radius: v.$radius-pill;
+    transition: background 0.15s;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: v.$text;
+      transition: transform 0.15s;
+    }
+  }
+}
+
+// Tags: the genres and the award options
+.pills {
+  label {
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+
+    &:checked + span {
+      background: v.$accent;
+      color: v.$accent-text;
+      border-color: v.$accent;
+      font-weight: 600;
+    }
+
+    &:focus-visible + span {
+      @include v.focus-ring;
+    }
+  }
+
+  span {
+    display: inline-block;
+    padding: 3px 11px;
+    margin: 0 4px 6px 0;
+    border: 1px solid v.$line;
+    border-radius: v.$radius-pill;
+    font-size: 13px;
+    color: v.$muted;
+  }
+}
+
+// Results
+#results {
+  &.loading {
+    opacity: 0.5;
+  }
+}
+
+.summary {
+  margin: 0 0 14px;
+  color: v.$muted;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  background: v.$panel;
+  border: 1px solid v.$line;
+  border-radius: v.$radius;
+  text-decoration: none;
+
+  &:hover {
+    border-color: v.$accent;
+  }
+
+  h2 {
+    margin: 0 0 2px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  p {
+    margin: 2px 0;
+    font-size: 13px;
+  }
+}
+
+.poster {
+  flex: none;
+  width: 82px;
+  height: 123px;
+  border-radius: v.$radius-small;
+  background: v.$line;
+  object-fit: cover;
+}
+
+.oscar-line {
+  color: v.$accent;
+  font-size: 12px;
+}
+
+.score {
+  color: v.$accent;
+  font-weight: 600;
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+
+  a {
+    padding: 7px 14px;
+    border: 1px solid v.$line;
+    border-radius: 8px;
+    text-decoration: none;
+
+    &:hover {
+      border-color: v.$accent;
+    }
+  }
+}
