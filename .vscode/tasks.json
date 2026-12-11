@@ -1,0 +1,80 @@
+{
+  // Press Ctrl+Shift+B to build the styles, start the site and open it inside VS Code.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Double Bill: build styles",
+      "type": "shell",
+      "command": "npm run css",
+      "problemMatcher": [],
+      "presentation": { "reveal": "silent", "panel": "shared" }
+    },
+    {
+      // Optional: rebuilds the stylesheet whenever an SCSS file is saved.
+      "label": "Double Bill: watch styles",
+      "type": "shell",
+      "command": "npm run css:watch",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "sass",
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Compiled|Error",
+          "endsPattern": "Sass is watching for changes"
+        }
+      },
+      "presentation": { "reveal": "silent", "panel": "dedicated" }
+    },
+    {
+      "label": "Double Bill: server",
+      "type": "shell",
+      "command": "uv run python manage.py runserver 127.0.0.1:8000",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "django",
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Performing system checks",
+          "endsPattern": "Starting development server at"
+        }
+      },
+      "presentation": { "reveal": "silent", "panel": "dedicated" }
+    },
+    {
+      // Runs the command-input below, which opens VS Code's Simple Browser.
+      "label": "Double Bill: open in VS Code",
+      "type": "shell",
+      "command": "echo Opened ${input:openSimpleBrowser}",
+      "problemMatcher": [],
+      "presentation": { "reveal": "never", "panel": "shared" }
+    },
+    {
+      "label": "Double Bill: run and open",
+      "dependsOn": [
+        "Double Bill: build styles",
+        "Double Bill: server",
+        "Double Bill: open in VS Code"
+      ],
+      "dependsOrder": "sequence",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Double Bill: tests",
+      "type": "shell",
+      "command": "uv run pytest -q",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "openSimpleBrowser",
+      "type": "command",
+      "command": "simpleBrowser.show",
+      "args": "http://127.0.0.1:8000"
+    }
+  ]
+}
