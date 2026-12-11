@@ -39,3 +39,4 @@ ignore = ["F401"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
+DJANGO_SETTINGS_MODULE = "double_bill.settings"
