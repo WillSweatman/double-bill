@@ -5,12 +5,22 @@ description = "A Python application managed with uv."
 requires-python = ">=3.13"
 license = "MIT"
 dependencies = [
+    "django>=6.1.4",
+    "httpx>=0.29.0",
+    "pandas>=3.1.2",
+    "psycopg[binary]>=3.3.10",
+    "pyarrow>=26.0.1",
     "python-dotenv>=1.1.1",
+    "scikit-learn>=1.10.0",
+    "truststore>=0.10.5",
 ]
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
     "pytest>=8.4",
+    "pytest-django>=4.14.0",
     "ruff>=0.12",
 ]
 
@@ -21,9 +31,11 @@ build-backend = "hatchling.build"
 [tool.ruff]
 target-version = "py313"
 line-length = 88
+extend-exclude = ["**/migrations/*.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
+ignore = ["F401"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
