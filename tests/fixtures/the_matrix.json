@@ -1,0 +1,688 @@
+{
+ "adult": false,
+ "backdrop_path": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+ "belongs_to_collection": {
+  "id": 2344,
+  "name": "The Matrix Collection",
+  "poster_path": "/bV9qTVHTVf0gkW0j7p7M0ILD4pG.jpg",
+  "backdrop_path": "/bRm2DEgUiYciDw3myHuYFInD7la.jpg"
+ },
+ "budget": 63000000,
+ "genres": [
+  {
+   "id": 28,
+   "name": "Action"
+  },
+  {
+   "id": 878,
+   "name": "Science Fiction"
+  }
+ ],
+ "homepage": "http://www.warnerbros.com/matrix",
+ "id": 603,
+ "imdb_id": "tt0133093",
+ "origin_country": [
+  "US"
+ ],
+ "original_language": "en",
+ "original_title": "The Matrix",
+ "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+ "popularity": 45.0927,
+ "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+ "production_companies": [
+  {
+   "id": 79,
+   "logo_path": "/at4uYdwAAgNRKhZuuFX8ShKSybw.png",
+   "name": "Village Roadshow Pictures",
+   "origin_country": "US"
+  },
+  {
+   "id": 372,
+   "logo_path": null,
+   "name": "Groucho II Film Partnership",
+   "origin_country": ""
+  },
+  {
+   "id": 1885,
+   "logo_path": "/xlvoOZr4s1PygosrwZyolIFe5xs.png",
+   "name": "Silver Pictures",
+   "origin_country": "US"
+  },
+  {
+   "id": 174,
+   "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+   "name": "Warner Bros. Pictures",
+   "origin_country": "US"
+  }
+ ],
+ "production_countries": [
+  {
+   "iso_3166_1": "US",
+   "name": "United States"
+  }
+ ],
+ "release_date": "1999-03-31",
+ "revenue": 463517383,
+ "runtime": 136,
+ "softcore": false,
+ "spoken_languages": [
+  {
+   "english_name": "English",
+   "iso_639_1": "en",
+   "name": "English"
+  }
+ ],
+ "status": "Released",
+ "tagline": "Believe the unbelievable.",
+ "title": "The Matrix",
+ "video": false,
+ "vote_average": 8.267,
+ "vote_count": 29485,
+ "credits": {
+  "cast": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 6384,
+    "known_for_department": "Acting",
+    "name": "Keanu Reeves",
+    "original_name": "Keanu Reeves",
+    "popularity": 8.3628,
+    "profile_path": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg",
+    "cast_id": 34,
+    "character": "Neo",
+    "credit_id": "52fe425bc3a36847f80181c1",
+    "order": 0
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 2975,
+    "known_for_department": "Acting",
+    "name": "Laurence Fishburne",
+    "original_name": "Laurence Fishburne",
+    "popularity": 4.4398,
+    "profile_path": "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg",
+    "cast_id": 21,
+    "character": "Morpheus",
+    "credit_id": "52fe425bc3a36847f801818d",
+    "order": 1
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 530,
+    "known_for_department": "Acting",
+    "name": "Carrie-Anne Moss",
+    "original_name": "Carrie-Anne Moss",
+    "popularity": 4.2545,
+    "profile_path": "/9zya72vRZYBQILfetACsnmCBgdj.jpg",
+    "cast_id": 22,
+    "character": "Trinity",
+    "credit_id": "52fe425bc3a36847f8018191",
+    "order": 2
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1331,
+    "known_for_department": "Acting",
+    "name": "Hugo Weaving",
+    "original_name": "Hugo Weaving",
+    "popularity": 4.6716,
+    "profile_path": "/lSC8Et0PYi5zeQb3IpPkFje7hgR.jpg",
+    "cast_id": 23,
+    "character": "Agent Smith",
+    "credit_id": "52fe425bc3a36847f8018195",
+    "order": 3
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9364,
+    "known_for_department": "Acting",
+    "name": "Gloria Foster",
+    "original_name": "Gloria Foster",
+    "popularity": 1.1019,
+    "profile_path": "/AriGXtC9fjBOia9Zr8CZjn4o3rx.jpg",
+    "cast_id": 24,
+    "character": "Oracle",
+    "credit_id": "52fe425bc3a36847f8018199",
+    "order": 4
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 532,
+    "known_for_department": "Acting",
+    "name": "Joe Pantoliano",
+    "original_name": "Joe Pantoliano",
+    "popularity": 3.0107,
+    "profile_path": "/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg",
+    "cast_id": 25,
+    "character": "Cypher",
+    "credit_id": "52fe425bc3a36847f801819d",
+    "order": 5
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9372,
+    "known_for_department": "Acting",
+    "name": "Marcus Chong",
+    "original_name": "Marcus Chong",
+    "popularity": 1.2412,
+    "profile_path": "/q9HQttibTj2MoXVtLjq2kKqmPrE.jpg",
+    "cast_id": 26,
+    "character": "Tank",
+    "credit_id": "52fe425bc3a36847f80181a1",
+    "order": 6
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 7244,
+    "known_for_department": "Acting",
+    "name": "Julian Arahanga",
+    "original_name": "Julian Arahanga",
+    "popularity": 0.8084,
+    "profile_path": "/g2YkF3PWSJU1vTKuURBH0DOMblm.jpg",
+    "cast_id": 27,
+    "character": "Apoc",
+    "credit_id": "52fe425bc3a36847f80181a5",
+    "order": 7
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9374,
+    "known_for_department": "Acting",
+    "name": "Matt Doran",
+    "original_name": "Matt Doran",
+    "popularity": 1.1556,
+    "profile_path": "/4HtMShAbsZ2AyFtq5z3bOVrvw2s.jpg",
+    "cast_id": 28,
+    "character": "Mouse",
+    "credit_id": "52fe425bc3a36847f80181a9",
+    "order": 8
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9376,
+    "known_for_department": "Acting",
+    "name": "Belinda McClory",
+    "original_name": "Belinda McClory",
+    "popularity": 0.9692,
+    "profile_path": "/wfTCwkIDJjH5k5DtuvcjP52PrLc.jpg",
+    "cast_id": 29,
+    "character": "Switch",
+    "credit_id": "52fe425bc3a36847f80181ad",
+    "order": 9
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9378,
+    "known_for_department": "Acting",
+    "name": "Anthony Ray Parker",
+    "original_name": "Anthony Ray Parker",
+    "popularity": 0.7903,
+    "profile_path": "/k03O1ClFvGRSedUnK0sAjTkrogX.jpg",
+    "cast_id": 30,
+    "character": "Dozer",
+    "credit_id": "52fe425bc3a36847f80181b1",
+    "order": 10
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9380,
+    "known_for_department": "Acting",
+    "name": "Paul Goddard",
+    "original_name": "Paul Goddard",
+    "popularity": 0.6099,
+    "profile_path": "/z6XP6Xhkh5ZE88gBOz2FnVQaKuf.jpg",
+    "cast_id": 31,
+    "character": "Agent Brown",
+    "credit_id": "52fe425bc3a36847f80181b5",
+    "order": 11
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 39545,
+    "known_for_department": "Acting",
+    "name": "Robert Taylor",
+    "original_name": "Robert Taylor",
+    "popularity": 1.8204,
+    "profile_path": "/wjeEGFarZNyvrqLL4W52eXnAnXe.jpg",
+    "cast_id": 38,
+    "character": "Agent Jones",
+    "credit_id": "52fe425bc3a36847f80181cb",
+    "order": 12
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9383,
+    "known_for_department": "Acting",
+    "name": "David Aston",
+    "original_name": "David Aston",
+    "popularity": 0.5466,
+    "profile_path": "/98TG57IaWdMGBG41NHsUIWtecPX.jpg",
+    "cast_id": 32,
+    "character": "Rhineheart",
+    "credit_id": "52fe425bc3a36847f80181b9",
+    "order": 13
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9384,
+    "known_for_department": "Acting",
+    "name": "Marc Aden Gray",
+    "original_name": "Marc Aden Gray",
+    "popularity": 0.4611,
+    "profile_path": "/veXu6ByX3OKooI9WBX6dg9U75B5.jpg",
+    "cast_id": 33,
+    "character": "Choi",
+    "credit_id": "52fe425bc3a36847f80181bd",
+    "order": 14
+   }
+  ],
+  "crew": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1091,
+    "known_for_department": "Production",
+    "name": "Joel Silver",
+    "original_name": "Joel Silver",
+    "popularity": 1.1509,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f801812f",
+    "department": "Production",
+    "job": "Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 4949,
+    "known_for_department": "Sound",
+    "name": "Don Davis",
+    "original_name": "Don Davis",
+    "popularity": 0.4409,
+    "profile_path": "/39dDBsvnw05JCw1Qft9h6wMgVB2.jpg",
+    "credit_id": "52fe425bc3a36847f8018135",
+    "department": "Sound",
+    "job": "Original Music Composer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9341,
+    "known_for_department": "Camera",
+    "name": "Bill Pope",
+    "original_name": "Bill Pope",
+    "popularity": 0.6006,
+    "profile_path": "/kpakvuSrk1D9D8WMt5SOi4Rs2EV.jpg",
+    "credit_id": "52fe425bc3a36847f801813b",
+    "department": "Camera",
+    "job": "Director of Photography"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 4671,
+    "known_for_department": "Editing",
+    "name": "Zach Staenberg",
+    "original_name": "Zach Staenberg",
+    "popularity": 0.5502,
+    "profile_path": "/fTE4gvedUe9xJRAdKUnCM09TkwZ.jpg",
+    "credit_id": "52fe425bc3a36847f8018141",
+    "department": "Editing",
+    "job": "Editor"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9340,
+    "known_for_department": "Directing",
+    "name": "Lana Wachowski",
+    "original_name": "Lana Wachowski",
+    "popularity": 1.9228,
+    "profile_path": "/4nE4ttPQBuw1virOz0LYT08c1Vm.jpg",
+    "credit_id": "6969712e4643f373c87f1c5f",
+    "department": "Directing",
+    "job": "Director"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9340,
+    "known_for_department": "Directing",
+    "name": "Lana Wachowski",
+    "original_name": "Lana Wachowski",
+    "popularity": 1.9228,
+    "profile_path": "/4nE4ttPQBuw1virOz0LYT08c1Vm.jpg",
+    "credit_id": "6969718ca1d897ce25d6657e",
+    "department": "Writing",
+    "job": "Writer"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9339,
+    "known_for_department": "Directing",
+    "name": "Lilly Wachowski",
+    "original_name": "Lilly Wachowski",
+    "popularity": 1.6579,
+    "profile_path": "/rCScAjSpeKA19BLNR07MqNNeeTT.jpg",
+    "credit_id": "696ab513963c17f6a3094d04",
+    "department": "Writing",
+    "job": "Writer"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9339,
+    "known_for_department": "Directing",
+    "name": "Lilly Wachowski",
+    "original_name": "Lilly Wachowski",
+    "popularity": 1.6579,
+    "profile_path": "/rCScAjSpeKA19BLNR07MqNNeeTT.jpg",
+    "credit_id": "696ab52c7f6c9ab39b5a1110",
+    "department": "Directing",
+    "job": "Director"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 1262,
+    "known_for_department": "Production",
+    "name": "Mali Finn",
+    "original_name": "Mali Finn",
+    "popularity": 0.5134,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f8018147",
+    "department": "Production",
+    "job": "Casting"
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 9342,
+    "known_for_department": "Production",
+    "name": "Shauna Wolifson",
+    "original_name": "Shauna Wolifson",
+    "popularity": 0.318,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f801814d",
+    "department": "Production",
+    "job": "Casting"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9343,
+    "known_for_department": "Art",
+    "name": "Owen Paterson",
+    "original_name": "Owen Paterson",
+    "popularity": 0.4831,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f8018153",
+    "department": "Art",
+    "job": "Production Design"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9344,
+    "known_for_department": "Art",
+    "name": "Hugh Bateup",
+    "original_name": "Hugh Bateup",
+    "popularity": 0.4674,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f8018159",
+    "department": "Art",
+    "job": "Art Direction"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9345,
+    "known_for_department": "Art",
+    "name": "Michelle McGahey",
+    "original_name": "Michelle McGahey",
+    "popularity": 0.1735,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f801815f",
+    "department": "Art",
+    "job": "Art Direction"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9346,
+    "known_for_department": "Art",
+    "name": "Lisa Brennan",
+    "original_name": "Lisa Brennan",
+    "popularity": 0.2588,
+    "profile_path": null,
+    "credit_id": "52fe425bc3a36847f8018165",
+    "department": "Art",
+    "job": "Set Decoration"
+   }
+  ]
+ },
+ "keywords": {
+  "keywords": [
+   {
+    "id": 312,
+    "name": "man vs machine"
+   },
+   {
+    "id": 779,
+    "name": "martial arts"
+   },
+   {
+    "id": 663,
+    "name": "fortune teller"
+   },
+   {
+    "id": 310,
+    "name": "artificial intelligence (a.i.)"
+   },
+   {
+    "id": 83,
+    "name": "saving the world"
+   },
+   {
+    "id": 530,
+    "name": "prophecy"
+   },
+   {
+    "id": 490,
+    "name": "philosophy"
+   },
+   {
+    "id": 4565,
+    "name": "dystopia"
+   },
+   {
+    "id": 1501,
+    "name": "allegory"
+   },
+   {
+    "id": 3074,
+    "name": "insurgence"
+   },
+   {
+    "id": 4238,
+    "name": "chosen one"
+   },
+   {
+    "id": 3972,
+    "name": "simulated reality "
+   },
+   {
+    "id": 12190,
+    "name": "cyberpunk"
+   },
+   {
+    "id": 163540,
+    "name": "christ allegory"
+   },
+   {
+    "id": 194063,
+    "name": "messiah"
+   },
+   {
+    "id": 221385,
+    "name": "gnosticism"
+   },
+   {
+    "id": 238160,
+    "name": "christ figure"
+   },
+   {
+    "id": 240422,
+    "name": "wonder"
+   },
+   {
+    "id": 282217,
+    "name": "christian allegory"
+   }
+  ]
+ },
+ "alternative_titles": {
+  "titles": [
+   {
+    "iso_3166_1": "TH",
+    "title": "เพาะพันธุ์มนุษย์เหนือโลก",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "GR",
+    "title": "Μάτριξ",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "KR",
+    "title": "매트릭스",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "HK",
+    "title": "廿二世紀殺人網絡",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "TW",
+    "title": "廿二世紀殺人網絡",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "CN",
+    "title": "廿二世紀殺人網絡",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "TW",
+    "title": "駭客任務",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "AM",
+    "title": "Մատրիցա",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "BY",
+    "title": "Матрыца",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "US",
+    "title": "The Matrix 1",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "CH",
+    "title": "Matrix 1",
+    "type": "short title"
+   }
+  ]
+ },
+ "release_dates": {
+  "results": [
+   {
+    "iso_3166_1": "GB",
+    "release_dates": [
+     {
+      "certification": "15",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "1999-06-11T00:00:00.000Z",
+      "type": 3
+     },
+     {
+      "certification": "15",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "Re-Release",
+      "release_date": "2021-12-03T00:00:00.000Z",
+      "type": 3
+     }
+    ]
+   },
+   {
+    "iso_3166_1": "US",
+    "release_dates": [
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "Westwood, California",
+      "release_date": "1999-03-24T00:00:00.000Z",
+      "type": 1
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "1999-03-31T00:00:00.000Z",
+      "type": 3
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "Dolby Cinema Re-Release",
+      "release_date": "2024-03-20T00:00:00.000Z",
+      "type": 3
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "Peacock",
+      "release_date": "2020-07-15T00:00:00.000Z",
+      "type": 4
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "4K Ultra HD",
+      "release_date": "2018-05-22T00:00:00.000Z",
+      "type": 5
+     }
+    ]
+   }
+  ]
+ }
+}

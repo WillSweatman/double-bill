@@ -1,0 +1,786 @@
+{
+ "adult": false,
+ "backdrop_path": "/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+ "belongs_to_collection": null,
+ "budget": 25000000,
+ "genres": [
+  {
+   "id": 80,
+   "name": "Crime"
+  },
+  {
+   "id": 53,
+   "name": "Thriller"
+  },
+  {
+   "id": 37,
+   "name": "Western"
+  }
+ ],
+ "homepage": "",
+ "id": 6977,
+ "imdb_id": "tt0477348",
+ "origin_country": [
+  "US"
+ ],
+ "original_language": "en",
+ "original_title": "No Country for Old Men",
+ "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+ "popularity": 21.7436,
+ "poster_path": "/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+ "production_companies": [
+  {
+   "id": 14,
+   "logo_path": "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+   "name": "Miramax",
+   "origin_country": "US"
+  },
+  {
+   "id": 838,
+   "logo_path": "/tcW3UqV46Mdq6GyaS1ydEDocEDF.png",
+   "name": "Paramount Vantage",
+   "origin_country": "US"
+  },
+  {
+   "id": 258,
+   "logo_path": "/tMI4xPwgxfNaNId3h9dOcHGU1NI.png",
+   "name": "Scott Rudin Productions",
+   "origin_country": "US"
+  },
+  {
+   "id": 2092,
+   "logo_path": "/9IAf3DxvsjOVSQVjX5F22jTU4Nh.png",
+   "name": "Mike Zoss Productions",
+   "origin_country": "US"
+  }
+ ],
+ "production_countries": [
+  {
+   "iso_3166_1": "US",
+   "name": "United States"
+  }
+ ],
+ "release_date": "2007-11-09",
+ "revenue": 171627166,
+ "runtime": 122,
+ "softcore": false,
+ "spoken_languages": [
+  {
+   "english_name": "English",
+   "iso_639_1": "en",
+   "name": "English"
+  },
+  {
+   "english_name": "Spanish",
+   "iso_639_1": "es",
+   "name": "Español"
+  }
+ ],
+ "status": "Released",
+ "tagline": "There are no clean getaways.",
+ "title": "No Country for Old Men",
+ "video": false,
+ "vote_average": 7.951,
+ "vote_count": 14205,
+ "credits": {
+  "cast": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 3810,
+    "known_for_department": "Acting",
+    "name": "Javier Bardem",
+    "original_name": "Javier Bardem",
+    "popularity": 6.3337,
+    "profile_path": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
+    "cast_id": 2,
+    "character": "Anton Chigurh",
+    "credit_id": "52fe446dc3a36847f80957b3",
+    "order": 0
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 2176,
+    "known_for_department": "Acting",
+    "name": "Tommy Lee Jones",
+    "original_name": "Tommy Lee Jones",
+    "popularity": 4.5558,
+    "profile_path": "/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg",
+    "cast_id": 1,
+    "character": "Ed Tom Bell",
+    "credit_id": "52fe446dc3a36847f80957af",
+    "order": 1
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 16851,
+    "known_for_department": "Acting",
+    "name": "Josh Brolin",
+    "original_name": "Josh Brolin",
+    "popularity": 7.6646,
+    "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg",
+    "cast_id": 3,
+    "character": "Llewelyn Moss",
+    "credit_id": "52fe446dc3a36847f80957b7",
+    "order": 2
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 57755,
+    "known_for_department": "Acting",
+    "name": "Woody Harrelson",
+    "original_name": "Woody Harrelson",
+    "popularity": 6.2335,
+    "profile_path": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg",
+    "cast_id": 4,
+    "character": "Carson Wells",
+    "credit_id": "52fe446dc3a36847f80957bb",
+    "order": 3
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 9015,
+    "known_for_department": "Acting",
+    "name": "Kelly Macdonald",
+    "original_name": "Kelly Macdonald",
+    "popularity": 2.9855,
+    "profile_path": "/k0yVocTnTMWlNdaeOO7YRViCdhO.jpg",
+    "cast_id": 5,
+    "character": "Carla Jean Moss",
+    "credit_id": "52fe446dc3a36847f80957bf",
+    "order": 4
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 39520,
+    "known_for_department": "Acting",
+    "name": "Garret Dillahunt",
+    "original_name": "Garret Dillahunt",
+    "popularity": 2.2603,
+    "profile_path": "/7wHWTkIhre0j9L9CY2t5VVwg630.jpg",
+    "cast_id": 6,
+    "character": "Wendell",
+    "credit_id": "52fe446dc3a36847f80957c3",
+    "order": 5
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 41249,
+    "known_for_department": "Acting",
+    "name": "Tess Harper",
+    "original_name": "Tess Harper",
+    "popularity": 1.5662,
+    "profile_path": "/j46COI83EgAJTM4nqoB0eiNHY0s.jpg",
+    "cast_id": 7,
+    "character": "Loretta Bell",
+    "credit_id": "52fe446dc3a36847f80957c7",
+    "order": 6
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 12852,
+    "known_for_department": "Acting",
+    "name": "Barry Corbin",
+    "original_name": "Barry Corbin",
+    "popularity": 2.2229,
+    "profile_path": "/avNg0rmudSPg30f8Xt9BwkPDC17.jpg",
+    "cast_id": 8,
+    "character": "Ellis",
+    "credit_id": "52fe446dc3a36847f80957cb",
+    "order": 7
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 17401,
+    "known_for_department": "Acting",
+    "name": "Stephen Root",
+    "original_name": "Stephen Root",
+    "popularity": 4.5221,
+    "profile_path": "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg",
+    "cast_id": 9,
+    "character": "Man Who Hires Wells",
+    "credit_id": "52fe446dc3a36847f80957cf",
+    "order": 8
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 51732,
+    "known_for_department": "Acting",
+    "name": "Rodger Boyce",
+    "original_name": "Rodger Boyce",
+    "popularity": 0.6636,
+    "profile_path": "/7ZgjcEJWDpQhtwLBg44uJPUlPvp.jpg",
+    "cast_id": 10,
+    "character": "El Paso Sheriff",
+    "credit_id": "52fe446dc3a36847f80957d3",
+    "order": 9
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 5151,
+    "known_for_department": "Acting",
+    "name": "Beth Grant",
+    "original_name": "Beth Grant",
+    "popularity": 1.6017,
+    "profile_path": "/6THLoPYhIu422TqUmQDgnQRfYxA.jpg",
+    "cast_id": 11,
+    "character": "Carla Jean's Mother",
+    "credit_id": "52fe446dc3a36847f80957d7",
+    "order": 10
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 51733,
+    "known_for_department": "Acting",
+    "name": "Ana Reeder",
+    "original_name": "Ana Reeder",
+    "popularity": 0.7428,
+    "profile_path": "/vxi8a8SkBZS4UqchRw3gbLifNXq.jpg",
+    "cast_id": 12,
+    "character": "Poolside Woman",
+    "credit_id": "52fe446dc3a36847f80957db",
+    "order": 11
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 51734,
+    "known_for_department": "Acting",
+    "name": "Kit Gwin",
+    "original_name": "Kit Gwin",
+    "popularity": 0.3254,
+    "profile_path": "/AvpmPDrZZE8RzRdikzGqIWWZ1XA.jpg",
+    "cast_id": 13,
+    "character": "Sheriff Bell's Secretary",
+    "credit_id": "52fe446dc3a36847f80957df",
+    "order": 12
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 51735,
+    "known_for_department": "Acting",
+    "name": "Zach Hopkins",
+    "original_name": "Zach Hopkins",
+    "popularity": 0.0761,
+    "profile_path": null,
+    "cast_id": 14,
+    "character": "Strangled Deputy",
+    "credit_id": "52fe446dc3a36847f80957e3",
+    "order": 13
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 2026754,
+    "known_for_department": "Acting",
+    "name": "Chip Love",
+    "original_name": "Chip Love",
+    "popularity": 0.1569,
+    "profile_path": null,
+    "cast_id": 64,
+    "character": "Man in Ford",
+    "credit_id": "5ada56f8c3a368692c001829",
+    "order": 14
+   }
+  ],
+  "crew": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 151,
+    "known_for_department": "Camera",
+    "name": "Roger Deakins",
+    "original_name": "Roger Deakins",
+    "popularity": 1.1487,
+    "profile_path": "/y6tSqoDvl705BnLELyCuUqQujfv.jpg",
+    "credit_id": "52fe446dc3a36847f8095825",
+    "department": "Camera",
+    "job": "Director of Photography"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1224,
+    "known_for_department": "Writing",
+    "name": "Ethan Coen",
+    "original_name": "Ethan Coen",
+    "popularity": 1.6206,
+    "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+    "credit_id": "52fe446dc3a36847f809580d",
+    "department": "Production",
+    "job": "Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1223,
+    "known_for_department": "Directing",
+    "name": "Joel Coen",
+    "original_name": "Joel Coen",
+    "popularity": 2.0323,
+    "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+    "credit_id": "52fe446dc3a36847f8095807",
+    "department": "Production",
+    "job": "Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 2997,
+    "known_for_department": "Production",
+    "name": "Scott Rudin",
+    "original_name": "Scott Rudin",
+    "popularity": 0.8174,
+    "profile_path": "/sSaFhz7Fiq6T969nqQfvgeu7fyl.jpg",
+    "credit_id": "52fe446dc3a36847f8095801",
+    "department": "Production",
+    "job": "Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1224,
+    "known_for_department": "Writing",
+    "name": "Ethan Coen",
+    "original_name": "Ethan Coen",
+    "popularity": 1.6206,
+    "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+    "credit_id": "52fe446dc3a36847f8095849",
+    "department": "Editing",
+    "job": "Editor"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1223,
+    "known_for_department": "Directing",
+    "name": "Joel Coen",
+    "original_name": "Joel Coen",
+    "popularity": 2.0323,
+    "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+    "credit_id": "52fe446dc3a36847f80957f5",
+    "department": "Directing",
+    "job": "Director"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1225,
+    "known_for_department": "Sound",
+    "name": "Carter Burwell",
+    "original_name": "Carter Burwell",
+    "popularity": 0.7172,
+    "profile_path": "/dj5QcSYfXWoUnnL45kj8yoE8KdB.jpg",
+    "credit_id": "568466b4c3a3683628000856",
+    "department": "Sound",
+    "job": "Original Music Composer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1223,
+    "known_for_department": "Directing",
+    "name": "Joel Coen",
+    "original_name": "Joel Coen",
+    "popularity": 2.0323,
+    "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+    "credit_id": "568467eb9251414ecb00a6d2",
+    "department": "Editing",
+    "job": "Editor"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1224,
+    "known_for_department": "Writing",
+    "name": "Ethan Coen",
+    "original_name": "Ethan Coen",
+    "popularity": 1.6206,
+    "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+    "credit_id": "68cc39def4da692cc1bd0cdc",
+    "department": "Directing",
+    "job": "Director"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1224,
+    "known_for_department": "Writing",
+    "name": "Ethan Coen",
+    "original_name": "Ethan Coen",
+    "popularity": 1.6206,
+    "profile_path": "/lbL8LEcvuxNrzda37g3mysOS2qS.jpg",
+    "credit_id": "69864f3ea72fb7a79199d999",
+    "department": "Writing",
+    "job": "Writer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1223,
+    "known_for_department": "Directing",
+    "name": "Joel Coen",
+    "original_name": "Joel Coen",
+    "popularity": 2.0323,
+    "profile_path": "/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+    "credit_id": "69864f43cf9cd8704134567c",
+    "department": "Writing",
+    "job": "Writer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 6488,
+    "known_for_department": "Production",
+    "name": "Mark Roybal",
+    "original_name": "Mark Roybal",
+    "popularity": 0.6847,
+    "profile_path": null,
+    "credit_id": "52fe446dc3a36847f809581f",
+    "department": "Production",
+    "job": "Executive Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 10575,
+    "known_for_department": "Art",
+    "name": "Jess Gonchor",
+    "original_name": "Jess Gonchor",
+    "popularity": 1.145,
+    "profile_path": "/y1hqQSKyAX9o96NRaw68ZlCPDwr.jpg",
+    "credit_id": "52fe446dc3a36847f809582b",
+    "department": "Art",
+    "job": "Production Design"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 7418,
+    "known_for_department": "Costume & Make-Up",
+    "name": "Mary Zophres",
+    "original_name": "Mary Zophres",
+    "popularity": 0.6279,
+    "profile_path": "/kLvPS8HSyLSxvROaK9wlc9WlPlr.jpg",
+    "credit_id": "52fe446dc3a36847f8095831",
+    "department": "Costume & Make-Up",
+    "job": "Costume Design"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 44482,
+    "known_for_department": "Production",
+    "name": "Robert Graf",
+    "original_name": "Robert Graf",
+    "popularity": 0.4399,
+    "profile_path": null,
+    "credit_id": "52fe446dc3a36847f8095819",
+    "department": "Production",
+    "job": "Executive Producer"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 1484,
+    "known_for_department": "Production",
+    "name": "Ellen Chenoweth",
+    "original_name": "Ellen Chenoweth",
+    "popularity": 0.7102,
+    "profile_path": "/5zpVcxrqZXyOForETn5UeOJ8j4w.jpg",
+    "credit_id": "52fe446dc3a36847f809583d",
+    "department": "Production",
+    "job": "Casting"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 9619,
+    "known_for_department": "Sound",
+    "name": "Skip Lievsay",
+    "original_name": "Skip Lievsay",
+    "popularity": 0.6195,
+    "profile_path": "/2whUczAYkjZYOytRoaw0iOmCX0K.jpg",
+    "credit_id": "52fe446ec3a36847f809584f",
+    "department": "Sound",
+    "job": "Supervising Sound Editor"
+   }
+  ]
+ },
+ "keywords": {
+  "keywords": [
+   {
+    "id": 422,
+    "name": "vietnam veteran"
+   },
+   {
+    "id": 798,
+    "name": "sheriff"
+   },
+   {
+    "id": 900,
+    "name": "trailer park"
+   },
+   {
+    "id": 818,
+    "name": "based on novel or book"
+   },
+   {
+    "id": 2708,
+    "name": "hitman"
+   },
+   {
+    "id": 6259,
+    "name": "psychopath"
+   },
+   {
+    "id": 2149,
+    "name": "drug trafficking"
+   },
+   {
+    "id": 1556,
+    "name": "texas"
+   },
+   {
+    "id": 2669,
+    "name": "motel"
+   },
+   {
+    "id": 5616,
+    "name": "usa–mexico border"
+   },
+   {
+    "id": 10175,
+    "name": "drug cartel"
+   },
+   {
+    "id": 10855,
+    "name": "fate"
+   },
+   {
+    "id": 18034,
+    "name": "desert"
+   },
+   {
+    "id": 160798,
+    "name": "modern-day western"
+   },
+   {
+    "id": 168713,
+    "name": "neo-western"
+   },
+   {
+    "id": 181620,
+    "name": "tracking device"
+   },
+   {
+    "id": 193021,
+    "name": "cold blooded killer"
+   },
+   {
+    "id": 200574,
+    "name": "motel room"
+   },
+   {
+    "id": 206594,
+    "name": "cartel"
+   },
+   {
+    "id": 207268,
+    "name": "neo-noir"
+   },
+   {
+    "id": 208289,
+    "name": "1980s"
+   },
+   {
+    "id": 217064,
+    "name": "mexican cartel"
+   },
+   {
+    "id": 252472,
+    "name": "drug deal"
+   },
+   {
+    "id": 255356,
+    "name": "coin toss"
+   },
+   {
+    "id": 257412,
+    "name": "human nature"
+   },
+   {
+    "id": 259279,
+    "name": "captive bolt gun"
+   },
+   {
+    "id": 265556,
+    "name": "western noir"
+   },
+   {
+    "id": 279115,
+    "name": "horror western"
+   },
+   {
+    "id": 305164,
+    "name": "faithful adaptation"
+   }
+  ]
+ },
+ "alternative_titles": {
+  "titles": [
+   {
+    "iso_3166_1": "FR",
+    "title": "No Country for Old Men - Non, ce pays n'est pas pour le vieil homme",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "RU",
+    "title": "Старикам здесь не место",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "HK",
+    "title": "二百萬奪命奇案",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "IT",
+    "title": "Non e' un paese per vecchi",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "KR",
+    "title": "노인을 위한 나라는 없다",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "PL",
+    "title": "To nie jest kraj dla starych ludzi",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "ES",
+    "title": "No es país para viejos",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "AZ",
+    "title": "Qocalara Yer Yoxdur",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "AR",
+    "title": "Sin lugar para los débiles",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "CN",
+    "title": "老无所依",
+    "type": "电影"
+   },
+   {
+    "iso_3166_1": "AM",
+    "title": "Սա ծերերի տեղը չէ",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "BY",
+    "title": "Старым тут не месца",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "TR",
+    "title": "İhtiyarlara Yer Yok",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "BG",
+    "title": "Няма място за старите кучета",
+    "type": "Bulgarian"
+   }
+  ]
+ },
+ "release_dates": {
+  "results": [
+   {
+    "iso_3166_1": "GB",
+    "release_dates": [
+     {
+      "certification": "15",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2008-01-18T00:00:00.000Z",
+      "type": 3
+     }
+    ]
+   },
+   {
+    "iso_3166_1": "US",
+    "release_dates": [
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "El Capitan Theater in Hollywood, California",
+      "release_date": "2007-11-04T00:00:00.000Z",
+      "type": 1
+     },
+     {
+      "certification": "",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "New York Film Festival",
+      "release_date": "2007-10-06T00:00:00.000Z",
+      "type": 1
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2007-11-09T00:00:00.000Z",
+      "type": 2
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2007-11-21T00:00:00.000Z",
+      "type": 3
+     },
+     {
+      "certification": "",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2025-10-01T00:00:00.000Z",
+      "type": 4
+     },
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "The Criterion Collection 4K+Blu-Ray",
+      "release_date": "2024-12-10T00:00:00.000Z",
+      "type": 5
+     }
+    ]
+   }
+  ]
+ }
+}

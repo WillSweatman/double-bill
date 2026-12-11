@@ -1,0 +1,538 @@
+{
+ "adult": false,
+ "backdrop_path": "/fsyLxF8eIfZ2Z7DXmjD6n9vHmb8.jpg",
+ "belongs_to_collection": null,
+ "budget": 6000000,
+ "genres": [
+  {
+   "id": 18,
+   "name": "Drama"
+  },
+  {
+   "id": 10749,
+   "name": "Romance"
+  }
+ ],
+ "homepage": "http://www.theroommovie.com/",
+ "id": 17473,
+ "imdb_id": "tt0368226",
+ "origin_country": [
+  "US"
+ ],
+ "original_language": "en",
+ "original_title": "The Room",
+ "overview": "Johnny is a successful banker with great respect for and dedication to the people in his life, especially his future wife Lisa. The happy-go-lucky guy sees his world being torn apart when his friends begin to betray him one-by-one.",
+ "popularity": 4.3327,
+ "poster_path": "/9QscHN4pXj6Ja1k7e1ZT4vWDGnr.jpg",
+ "production_companies": [
+  {
+   "id": 3330,
+   "logo_path": null,
+   "name": "Chloe Productions",
+   "origin_country": "US"
+  },
+  {
+   "id": 3331,
+   "logo_path": null,
+   "name": "TPW Films",
+   "origin_country": "US"
+  },
+  {
+   "id": 3332,
+   "logo_path": null,
+   "name": "Wiseau-Films",
+   "origin_country": "US"
+  }
+ ],
+ "production_countries": [
+  {
+   "iso_3166_1": "US",
+   "name": "United States"
+  }
+ ],
+ "release_date": "2003-06-27",
+ "revenue": 1752988,
+ "runtime": 100,
+ "softcore": false,
+ "spoken_languages": [
+  {
+   "english_name": "English",
+   "iso_639_1": "en",
+   "name": "English"
+  }
+ ],
+ "status": "Released",
+ "tagline": "Can you ever really trust anyone?",
+ "title": "The Room",
+ "video": false,
+ "vote_average": 4.003,
+ "vote_count": 1630,
+ "credits": {
+  "cast": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81916,
+    "known_for_department": "Acting",
+    "name": "Tommy Wiseau",
+    "original_name": "Tommy Wiseau",
+    "popularity": 0.7875,
+    "profile_path": "/yw5nAqkITwLEZFUKf2LDlfOnwXq.jpg",
+    "cast_id": 1,
+    "character": "Johnny",
+    "credit_id": "52fe47299251416c7508fb21",
+    "order": 0
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 81917,
+    "known_for_department": "Acting",
+    "name": "Juliette Danielle",
+    "original_name": "Juliette Danielle",
+    "popularity": 0.8947,
+    "profile_path": "/4dU5buOHyl02zERuJfrVFherRTr.jpg",
+    "cast_id": 2,
+    "character": "Lisa",
+    "credit_id": "52fe47299251416c7508fb25",
+    "order": 1
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81918,
+    "known_for_department": "Acting",
+    "name": "Greg Sestero",
+    "original_name": "Greg Sestero",
+    "popularity": 0.4727,
+    "profile_path": "/ySLUoDUVQB1IjgsaX9ktPaz58Rh.jpg",
+    "cast_id": 3,
+    "character": "Mark",
+    "credit_id": "52fe47299251416c7508fb29",
+    "order": 2
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81919,
+    "known_for_department": "Acting",
+    "name": "Philip Haldiman",
+    "original_name": "Philip Haldiman",
+    "popularity": 0.2536,
+    "profile_path": "/sNJdUfzX8cryH1rnkez2MVacP10.jpg",
+    "cast_id": 4,
+    "character": "Denny",
+    "credit_id": "52fe47299251416c7508fb2d",
+    "order": 3
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 81920,
+    "known_for_department": "Acting",
+    "name": "Carolyn Minnott",
+    "original_name": "Carolyn Minnott",
+    "popularity": 0.2626,
+    "profile_path": "/v19B4yFF8j7iZogEhompBf2qdQb.jpg",
+    "cast_id": 5,
+    "character": "Claudette",
+    "credit_id": "52fe47299251416c7508fb31",
+    "order": 4
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 81921,
+    "known_for_department": "Acting",
+    "name": "Robyn Paris",
+    "original_name": "Robyn Paris",
+    "popularity": 0.2529,
+    "profile_path": "/gfUKgUYywqaz8Mv0YE8iOl2Y6Qz.jpg",
+    "cast_id": 6,
+    "character": "Michelle",
+    "credit_id": "52fe47299251416c7508fb35",
+    "order": 5
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81923,
+    "known_for_department": "Acting",
+    "name": "Kyle Vogt",
+    "original_name": "Kyle Vogt",
+    "popularity": 0.3205,
+    "profile_path": "/15EYzMZvxJzvSGKPpO5kMEbDjnb.jpg",
+    "cast_id": 8,
+    "character": "Peter",
+    "credit_id": "52fe47299251416c7508fb3d",
+    "order": 6
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81922,
+    "known_for_department": "Acting",
+    "name": "Scott Holmes",
+    "original_name": "Scott Holmes",
+    "popularity": 0.1841,
+    "profile_path": null,
+    "cast_id": 23,
+    "character": "Mike",
+    "credit_id": "5acd3f77c3a36834de08c956",
+    "order": 7
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81924,
+    "known_for_department": "Acting",
+    "name": "Greg Ellery",
+    "original_name": "Greg Ellery",
+    "popularity": 0.1707,
+    "profile_path": "/xosOgXUzkUWTmela4oPzqSZHlVs.jpg",
+    "cast_id": 9,
+    "character": "Steven",
+    "credit_id": "52fe47299251416c7508fb41",
+    "order": 8
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81925,
+    "known_for_department": "Acting",
+    "name": "Dan Janjigian",
+    "original_name": "Dan Janjigian",
+    "popularity": 0.2578,
+    "profile_path": "/wSPOQIx1MF3Cabk6v8CgZAuB9XJ.jpg",
+    "cast_id": 10,
+    "character": "Chris-R",
+    "credit_id": "52fe47299251416c7508fb45",
+    "order": 9
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 4489613,
+    "known_for_department": "Acting",
+    "name": "Piper Gore",
+    "original_name": "Piper Gore",
+    "popularity": 0.0174,
+    "profile_path": null,
+    "cast_id": 55,
+    "character": "Party Member #1",
+    "credit_id": "65aac157b0cd20013617ef8e",
+    "order": 10
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 4489614,
+    "known_for_department": "Acting",
+    "name": "Kari McDermott",
+    "original_name": "Kari McDermott",
+    "popularity": 0.0091,
+    "profile_path": null,
+    "cast_id": 56,
+    "character": "Party Member #2",
+    "credit_id": "65aac1738d52c9013081e725",
+    "order": 11
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 4489615,
+    "known_for_department": "Acting",
+    "name": "Jennifer Vanderbliek",
+    "original_name": "Jennifer Vanderbliek",
+    "popularity": 0.018,
+    "profile_path": null,
+    "cast_id": 57,
+    "character": "Party Member #3",
+    "credit_id": "65aac1866af8f80135be86b9",
+    "order": 12
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 2550361,
+    "known_for_department": "Acting",
+    "name": "Bennett Dunn",
+    "original_name": "Bennett Dunn",
+    "popularity": 0.3006,
+    "profile_path": null,
+    "cast_id": 58,
+    "character": "Party Member #4",
+    "credit_id": "65aac1dd5346610131cd560c",
+    "order": 13
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 3982690,
+    "known_for_department": "Acting",
+    "name": "Padma Moyer",
+    "original_name": "Padma Moyer",
+    "popularity": 0.0287,
+    "profile_path": null,
+    "cast_id": 53,
+    "character": "Susan",
+    "credit_id": "642242056a3448007bb66c41",
+    "order": 14
+   }
+  ],
+  "crew": [
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81916,
+    "known_for_department": "Acting",
+    "name": "Tommy Wiseau",
+    "original_name": "Tommy Wiseau",
+    "popularity": 0.7875,
+    "profile_path": "/yw5nAqkITwLEZFUKf2LDlfOnwXq.jpg",
+    "credit_id": "52fe47299251416c7508fb4b",
+    "department": "Directing",
+    "job": "Director"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81916,
+    "known_for_department": "Acting",
+    "name": "Tommy Wiseau",
+    "original_name": "Tommy Wiseau",
+    "popularity": 0.7875,
+    "profile_path": "/yw5nAqkITwLEZFUKf2LDlfOnwXq.jpg",
+    "credit_id": "539a506dc3a3684b86000582",
+    "department": "Writing",
+    "job": "Writer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 81916,
+    "known_for_department": "Acting",
+    "name": "Tommy Wiseau",
+    "original_name": "Tommy Wiseau",
+    "popularity": 0.7875,
+    "profile_path": "/yw5nAqkITwLEZFUKf2LDlfOnwXq.jpg",
+    "credit_id": "539a507ac3a3684b5e0005f8",
+    "department": "Production",
+    "job": "Producer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1330244,
+    "known_for_department": "Sound",
+    "name": "Mladen Milicevic",
+    "original_name": "Mladen Milicevic",
+    "popularity": 0.1962,
+    "profile_path": null,
+    "credit_id": "539a50fd0e0a260fab0007f5",
+    "department": "Sound",
+    "job": "Original Music Composer"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1085780,
+    "known_for_department": "Camera",
+    "name": "Todd Barron",
+    "original_name": "Todd Barron",
+    "popularity": 0.2102,
+    "profile_path": null,
+    "credit_id": "539a510b0e0a260fb0000810",
+    "department": "Camera",
+    "job": "Director of Photography"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 164890,
+    "known_for_department": "Editing",
+    "name": "Eric Chase",
+    "original_name": "Eric Chase",
+    "popularity": 0.1746,
+    "profile_path": null,
+    "credit_id": "539a51260e0a260fba0007ba",
+    "department": "Editing",
+    "job": "Editor"
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 3140737,
+    "known_for_department": "Art",
+    "name": "Mercedes Younger",
+    "original_name": "Mercedes Younger",
+    "popularity": 0.1135,
+    "profile_path": null,
+    "credit_id": "60db3d4c3fe160007d053881",
+    "department": "Art",
+    "job": "Production Design"
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 3140738,
+    "known_for_department": "Art",
+    "name": "Kendra Hollaway",
+    "original_name": "Kendra Hollaway",
+    "popularity": 0.0316,
+    "profile_path": null,
+    "credit_id": "60db3d5c2716710076499004",
+    "department": "Art",
+    "job": "Art Direction"
+   },
+   {
+    "adult": false,
+    "gender": 1,
+    "id": 1620723,
+    "known_for_department": "Costume & Make-Up",
+    "name": "Safowa Bright-Asare",
+    "original_name": "Safowa Bright-Asare",
+    "popularity": 0.2843,
+    "profile_path": "/6hU6kaFDZHth0DITK9mBi3gEhFA.jpg",
+    "credit_id": "60db3d6c3fe1600045a2e09a",
+    "department": "Costume & Make-Up",
+    "job": "Costume Design"
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 3140740,
+    "known_for_department": "Costume & Make-Up",
+    "name": "Amy Von Brock",
+    "original_name": "Amy Von Brock",
+    "popularity": 0.026,
+    "profile_path": null,
+    "credit_id": "60db3d930b7316007d1edd77",
+    "department": "Costume & Make-Up",
+    "job": "Key Makeup Artist"
+   },
+   {
+    "adult": false,
+    "gender": 2,
+    "id": 1416895,
+    "known_for_department": "Sound",
+    "name": "Troy Allen",
+    "original_name": "Troy Allen",
+    "popularity": 0.1817,
+    "profile_path": null,
+    "credit_id": "60db3dad880551002d1e1d4c",
+    "department": "Sound",
+    "job": "Foley Artist"
+   },
+   {
+    "adult": false,
+    "gender": 0,
+    "id": 3140741,
+    "known_for_department": "Sound",
+    "name": "Charles D. Ballard",
+    "original_name": "Charles D. Ballard",
+    "popularity": 0.0458,
+    "profile_path": null,
+    "credit_id": "60db3dbb3fe160007d05399a",
+    "department": "Sound",
+    "job": "Sound Effects"
+   }
+  ]
+ },
+ "keywords": {
+  "keywords": [
+   {
+    "id": 1326,
+    "name": "infidelity"
+   },
+   {
+    "id": 582,
+    "name": "san francisco, california"
+   },
+   {
+    "id": 9713,
+    "name": "friends"
+   },
+   {
+    "id": 9914,
+    "name": "slice of life"
+   },
+   {
+    "id": 11505,
+    "name": "drug pusher"
+   },
+   {
+    "id": 14534,
+    "name": "relationship"
+   },
+   {
+    "id": 14720,
+    "name": "love affair"
+   },
+   {
+    "id": 157286,
+    "name": "gold digger"
+   },
+   {
+    "id": 165402,
+    "name": "semi autobiographical"
+   },
+   {
+    "id": 323812,
+    "name": "so bad it’s good"
+   }
+  ]
+ },
+ "alternative_titles": {
+  "titles": [
+   {
+    "iso_3166_1": "KR",
+    "title": "더 룸",
+    "type": ""
+   },
+   {
+    "iso_3166_1": "JP",
+    "title": "ザ・ルーム",
+    "type": ""
+   }
+  ]
+ },
+ "release_dates": {
+  "results": [
+   {
+    "iso_3166_1": "GB",
+    "release_dates": [
+     {
+      "certification": "18",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2009-08-18T00:00:00.000Z",
+      "type": 2
+     }
+    ]
+   },
+   {
+    "iso_3166_1": "US",
+    "release_dates": [
+     {
+      "certification": "R",
+      "descriptors": [],
+      "iso_639_1": "",
+      "note": "",
+      "release_date": "2003-06-27T00:00:00.000Z",
+      "type": 3
+     },
+     {
+      "certification": "",
+      "descriptors": [],
+      "iso_639_1": "en",
+      "note": "in Tubi",
+      "release_date": "2026-09-04T00:00:00.000Z",
+      "type": 4
+     }
+    ]
+   }
+  ]
+ }
+}
